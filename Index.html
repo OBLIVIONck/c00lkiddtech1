@@ -245,6 +245,36 @@
             </button>
                                     
             <button class="game-btn"
+              onclick="loadGame('https://script.google.com/macros/s/AKfycbzEbzXxS4zazELSeJtXyLaPrJhPMEJsh2lACeG_0Ky7xTL0ewG0m1iJeU2d1K0OmeGOug/exec')">
+              Pokemon FireRed
+            </button>
+                                    
+            <button class="game-btn"
+              onclick="loadGame('https://script.google.com/macros/s/AKfycbydeGJlDAWwZCE5PY08zOOmx37ItizsHHLSxDEwAEOsGgT7n9rqb4V1Anelns4sezU6/exec')">
+              Pokemon Emerald
+            </button>
+                                    
+            <button class="game-btn"
+              onclick="loadGame('https://script.google.com/macros/s/AKfycbxWYXzXN3TRwxELxgrTkjmE5hyqPMgzdNn6clWSzVcU-m0m9MDdHHb-VP-VDnz06vNe/exec')">
+              Pokemon LeafGreen
+            </button>
+                                    
+            <button class="game-btn"
+              onclick="loadGame('https://script.google.com/macros/s/AKfycbyeS8uFFwRdwOSD8Nx9TgRvHjajV_wF-Hhcb1yylBWSderXu0DEwCWC639oGWZThrjP/exec')">
+              Pokemon Sapphire
+            </button>
+                                    
+            <button class="game-btn"
+              onclick="loadGame('https://script.google.com/macros/s/AKfycbzko-jYosRIzpmg-KpkoHGNgpO1OOSZtXHpDueOjZAvnk33jaD03Oav_YNvsQdmBh1v/exec')">
+              Pokemon Tower Defence
+            </button>
+                                                
+            <button class="game-btn"
+              onclick="loadGame('https://script.google.com/macros/s/AKfycbwPWcmKvRggYtQsemkyBJ9w514oWlSDdCXgB9apslY2d6a3DHsG7esJpzHTR9Kuj-1L/exec')">
+              Pokemon Unbound
+            </button>
+                                    
+            <button class="game-btn"
               onclick="loadGame('https://script.google.com/macros/s/AKfycbzjgnGGeTNL2DTjJzVx3WGvsLjEyA47O6xYss-ijTLWWwrQv9siK9Gn_QqNDlDkrc27/exec')">
               man face nugget clicker
             </button>
@@ -282,6 +312,26 @@
             <button class="game-btn"
               onclick="loadGame('https://script.google.com/macros/s/AKfycbzwDflD6NVq9iPdEWsRyyI4iqR_k47P-BK4sn_vpYaZGsPJz3zDYRDy45azzYiPnYs/exec')">
               Bottle Flip 3D
+            </button>
+            
+            <button class="game-btn"
+              onclick="loadGame('https://script.google.com/macros/s/AKfycbxW-a2XMHS7l-P9axttPeNMNvqHDH3gDK7ZWD62oiEYLd4tTS1ppiM9_3aAGEvlmeHUSQ/exec')">
+              UNO
+            </button>
+            
+            <button class="game-btn"
+              onclick="loadGame('https://script.google.com/macros/s/AKfycbx9z-8dgnQm5HtguTN1a6ij3Dcb_op9-d9dsT4CDOt4IVOc7JSvGt3k1PS3-083XIEF/exec')">
+              OVO 2
+            </button>
+            
+            <button class="game-btn"
+              onclick="loadGame('https://r-js-games-v2.vercel.app/blumgi-rocket')">
+              Blumgi Rocket
+            </button>
+            
+            <button class="game-btn"
+              onclick="loadGame('https://r-js-games-v2.vercel.app/drive-mad')">
+              Drive Mad
             </button>
           </div>
 
@@ -325,7 +375,7 @@
       document.getElementById("page-" + id).classList.add("active");
     }
 
-    // Load username from Apps Script
+    // Load username from Apps Script (if available)
     try {
       if (google && google.script && google.script.run) {
         google.script.run
@@ -339,7 +389,7 @@
       // ignore if not in Apps Script or google.script not defined
     }
 
-    // Load a game URL into the game screen
+    // Load a game URL into the game screen (embed inside page)
     function loadGame(url) {
       const screen = document.getElementById("gameScreen");
 
